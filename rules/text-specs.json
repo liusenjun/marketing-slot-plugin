@@ -1,0 +1,991 @@
+{
+  "01-H5头图-左右结构.txt": {
+    "frame": "H5头图-左右结构",
+    "texts": [
+      {
+        "at": null,
+        "text": "全城小时达｜慢必赔",
+        "name": "全城小时达｜慢必赔",
+        "font": "PingFang HK",
+        "size": "32",
+        "weight": null,
+        "color": "#FFFFFF",
+        "lh": "28",
+        "ls": "13.44"
+      }
+    ]
+  },
+  "02-微信分享-左右结构.txt": {
+    "frame": "微信分享-左右结构",
+    "texts": [
+      {
+        "at": null,
+        "text": "全城小时达｜慢必赔",
+        "name": "全城小时达｜慢必赔",
+        "font": "PingFang HK",
+        "size": "17.92",
+        "weight": null,
+        "color": "#FFFFFF",
+        "lh": "15.68",
+        "ls": "7.53"
+      },
+      {
+        "at": "@资源位固有-cta",
+        "text": "领券下单",
+        "name": "领券下单",
+        "font": "MFYuanHei",
+        "size": "29.52",
+        "weight": null,
+        "color": "#FFFFFF",
+        "lh": "29.52",
+        "ls": "2.95"
+      }
+    ]
+  },
+  "03-开屏-1242_2688.txt": {
+    "frame": "开屏-1242*2688",
+    "texts": [
+      {
+        "at": "@logo",
+        "text": "·滴滴一下 万物送达",
+        "name": "·滴滴一下 万物送达",
+        "font": "Alimama ShuHeiTi",
+        "size": "56",
+        "weight": "700",
+        "color": "#FFFFFF",
+        "lh": "56",
+        "ls": null
+      },
+      {
+        "at": "@promo",
+        "text": "快送跑腿",
+        "name": "快送跑腿",
+        "font": "PingFang SC",
+        "size": "38.59",
+        "weight": "500",
+        "color": "#000000",
+        "lh": "54",
+        "ls": null
+      },
+      {
+        "at": "@promo",
+        "text": "特价拼车",
+        "name": "特价拼车",
+        "font": "PingFang SC",
+        "size": "33.28",
+        "weight": "500",
+        "color": "#000000",
+        "lh": "47",
+        "ls": null
+      },
+      {
+        "at": "@promo",
+        "text": "搬家",
+        "name": "搬家",
+        "font": "PingFang SC",
+        "size": "33.28",
+        "weight": "500",
+        "color": "#000000",
+        "lh": "47",
+        "ls": null
+      },
+      {
+        "at": "@promo",
+        "text": "公交地铁",
+        "name": "公交地铁",
+        "font": "PingFang SC",
+        "size": "33.28",
+        "weight": "500",
+        "color": "#000000",
+        "lh": "47",
+        "ls": null
+      },
+      {
+        "at": "@promo",
+        "text": "送货",
+        "name": "送货",
+        "font": "PingFang SC",
+        "size": "33.28",
+        "weight": "500",
+        "color": "#000000",
+        "lh": "47",
+        "ls": null
+      }
+    ]
+  },
+  "04-开屏-1242_2208.txt": {
+    "frame": "开屏-1242*2208",
+    "texts": [
+      {
+        "at": "@logo",
+        "text": "·滴滴一下 万物送达",
+        "name": "·滴滴一下 万物送达",
+        "font": "Alimama ShuHeiTi",
+        "size": "56",
+        "weight": "700",
+        "color": "#FFFFFF",
+        "lh": "56",
+        "ls": null
+      },
+      {
+        "at": "@promo",
+        "text": "快送跑腿",
+        "name": "快送跑腿",
+        "font": "PingFang SC",
+        "size": "38.59",
+        "weight": "500",
+        "color": "#000000",
+        "lh": "54",
+        "ls": null
+      },
+      {
+        "at": "@promo",
+        "text": "特价拼车",
+        "name": "特价拼车",
+        "font": "PingFang SC",
+        "size": "33.28",
+        "weight": "500",
+        "color": "#000000",
+        "lh": "47",
+        "ls": null
+      },
+      {
+        "at": "@promo",
+        "text": "搬家",
+        "name": "搬家",
+        "font": "PingFang SC",
+        "size": "33.28",
+        "weight": "500",
+        "color": "#000000",
+        "lh": "47",
+        "ls": null
+      },
+      {
+        "at": "@promo",
+        "text": "公交地铁",
+        "name": "公交地铁",
+        "font": "PingFang SC",
+        "size": "33.28",
+        "weight": "500",
+        "color": "#000000",
+        "lh": "47",
+        "ls": null
+      },
+      {
+        "at": "@promo",
+        "text": "送货",
+        "name": "送货",
+        "font": "PingFang SC",
+        "size": "33.28",
+        "weight": "500",
+        "color": "#000000",
+        "lh": "47",
+        "ls": null
+      }
+    ]
+  },
+  "05-开屏-640_960.txt": {
+    "frame": "开屏-640*960",
+    "texts": [
+      {
+        "at": "@logo",
+        "text": "·滴滴一下 万物送达",
+        "name": "·滴滴一下 万物送达",
+        "font": "Alimama ShuHeiTi",
+        "size": "28.86",
+        "weight": "700",
+        "color": "#FFFFFF",
+        "lh": "28.86",
+        "ls": null
+      },
+      {
+        "at": "@promo",
+        "text": "快送跑腿",
+        "name": "快送跑腿",
+        "font": "PingFang SC",
+        "size": "19.9",
+        "weight": "500",
+        "color": "#000000",
+        "lh": "28",
+        "ls": null
+      },
+      {
+        "at": "@promo",
+        "text": "特价拼车",
+        "name": "特价拼车",
+        "font": "PingFang SC",
+        "size": "17.16",
+        "weight": "500",
+        "color": "#000000",
+        "lh": "24",
+        "ls": null
+      },
+      {
+        "at": "@promo",
+        "text": "搬家",
+        "name": "搬家",
+        "font": "PingFang SC",
+        "size": "17.16",
+        "weight": "500",
+        "color": "#000000",
+        "lh": "24",
+        "ls": null
+      },
+      {
+        "at": "@promo",
+        "text": "公交地铁",
+        "name": "公交地铁",
+        "font": "PingFang SC",
+        "size": "17.16",
+        "weight": "500",
+        "color": "#000000",
+        "lh": "24",
+        "ls": null
+      },
+      {
+        "at": "@promo",
+        "text": "送货",
+        "name": "送货",
+        "font": "PingFang SC",
+        "size": "17.16",
+        "weight": "500",
+        "color": "#000000",
+        "lh": "24",
+        "ls": null
+      }
+    ]
+  },
+  "06-弹窗-3张券.txt": {
+    "frame": "弹窗-3张券",
+    "texts": [
+      {
+        "at": "@资源位固有-品牌",
+        "text": "·滴滴一下 万物送达",
+        "name": "·滴滴一下 万物送达",
+        "font": "Alimama ShuHeiTi",
+        "size": "44.8",
+        "weight": "700",
+        "color": "#FFFFFF",
+        "lh": "44.8",
+        "ls": null
+      },
+      {
+        "at": "@资源位固有-3张券",
+        "text": "5",
+        "name": "5",
+        "font": "Uni Sans",
+        "size": "100",
+        "weight": "900",
+        "color": "#FFFFFF",
+        "lh": "100",
+        "ls": null
+      },
+      {
+        "at": "@资源位固有-3张券",
+        "text": "折",
+        "name": "折",
+        "font": "PingFang SC",
+        "size": "21.84",
+        "weight": "500",
+        "color": "#FFFFFF",
+        "lh": "21.84",
+        "ls": null
+      },
+      {
+        "at": "@资源位固有-3张券",
+        "text": "折",
+        "name": "折",
+        "font": "MFYuanHei",
+        "size": "42",
+        "weight": null,
+        "color": "#FFFFFF",
+        "lh": "42",
+        "ls": null
+      },
+      {
+        "at": "@资源位固有-3张券",
+        "text": "快送优惠券",
+        "name": "快送优惠券",
+        "font": "MFYuanHei",
+        "size": "48",
+        "weight": null,
+        "color": "#FFFFFF",
+        "lh": "46",
+        "ls": null
+      },
+      {
+        "at": "@资源位固有-3张券",
+        "text": "*规则详见优惠券列表",
+        "name": "*规则详见优惠券列表",
+        "font": "PingFang SC",
+        "size": "24",
+        "weight": null,
+        "color": "#FFFFFF",
+        "lh": "24",
+        "ls": null
+      },
+      {
+        "at": "@资源位固有-3张券",
+        "text": "7",
+        "name": "7",
+        "font": "Uni Sans",
+        "size": "100",
+        "weight": "900",
+        "color": "#FFFFFF",
+        "lh": "100",
+        "ls": null
+      },
+      {
+        "at": "@资源位固有-3张券",
+        "text": "起",
+        "name": "起",
+        "font": "PingFang SC",
+        "size": "21.84",
+        "weight": "500",
+        "color": "#FFFFFF",
+        "lh": "21.84",
+        "ls": null
+      },
+      {
+        "at": "@资源位固有-3张券",
+        "text": "折",
+        "name": "折",
+        "font": "MFYuanHei",
+        "size": "42",
+        "weight": null,
+        "color": "#FFFFFF",
+        "lh": "42",
+        "ls": null
+      },
+      {
+        "at": "@资源位固有-3张券",
+        "text": "快送优惠券",
+        "name": "快送优惠券",
+        "font": "MFYuanHei",
+        "size": "48",
+        "weight": null,
+        "color": "#FFFFFF",
+        "lh": "46",
+        "ls": null
+      },
+      {
+        "at": "@资源位固有-3张券",
+        "text": "*规则详见优惠券列表",
+        "name": "*规则详见优惠券列表",
+        "font": "PingFang SC",
+        "size": "24",
+        "weight": null,
+        "color": "#FFFFFF",
+        "lh": "24",
+        "ls": null
+      },
+      {
+        "at": "@资源位固有-3张券",
+        "text": "免单",
+        "name": "免单",
+        "font": "MF YuanHei",
+        "size": "75",
+        "weight": null,
+        "color": "#FFFFFF",
+        "lh": "100",
+        "ls": null
+      },
+      {
+        "at": "@资源位固有-3张券",
+        "text": "快送优惠券",
+        "name": "快送优惠券",
+        "font": "MFYuanHei",
+        "size": "48",
+        "weight": null,
+        "color": "#FFFFFF",
+        "lh": "46",
+        "ls": null
+      },
+      {
+        "at": "@资源位固有-3张券",
+        "text": "*规则详见优惠券列表",
+        "name": "*规则详见优惠券列表",
+        "font": "PingFang SC",
+        "size": "24",
+        "weight": null,
+        "color": "#FFFFFF",
+        "lh": "24",
+        "ls": null
+      },
+      {
+        "at": "@资源位固有-cta",
+        "text": "收下",
+        "name": "收下",
+        "font": "MFYuanHei",
+        "size": "72",
+        "weight": null,
+        "color": "#FFFFFF",
+        "lh": "72",
+        "ls": "7.2"
+      },
+      {
+        "at": null,
+        "text": "全城小时达｜慢必赔",
+        "name": "全城小时达｜慢必赔",
+        "font": "PingFang HK",
+        "size": "30.91",
+        "weight": null,
+        "color": "#FFFFFF",
+        "lh": "27.05",
+        "ls": "7.73"
+      }
+    ]
+  },
+  "07-网约车-行后弹窗.txt": {
+    "frame": "网约车-行后弹窗",
+    "texts": [
+      {
+        "at": "@资源位固有-品牌",
+        "text": "·滴滴一下 万物送达",
+        "name": "·滴滴一下 万物送达",
+        "font": "Alimama ShuHeiTi",
+        "size": "44.8",
+        "weight": "700",
+        "color": "#FFFFFF",
+        "lh": "44.8",
+        "ls": null
+      },
+      {
+        "at": "@资源位固有-3张券",
+        "text": "5",
+        "name": "5",
+        "font": "Uni Sans",
+        "size": "100",
+        "weight": "900",
+        "color": "#FFFFFF",
+        "lh": "100",
+        "ls": null
+      },
+      {
+        "at": "@资源位固有-3张券",
+        "text": "折",
+        "name": "折",
+        "font": "PingFang SC",
+        "size": "21.84",
+        "weight": "500",
+        "color": "#FFFFFF",
+        "lh": "21.84",
+        "ls": null
+      },
+      {
+        "at": "@资源位固有-3张券",
+        "text": "折",
+        "name": "折",
+        "font": "MFYuanHei",
+        "size": "42",
+        "weight": null,
+        "color": "#FFFFFF",
+        "lh": "42",
+        "ls": null
+      },
+      {
+        "at": "@资源位固有-3张券",
+        "text": "快送优惠券",
+        "name": "快送优惠券",
+        "font": "MFYuanHei",
+        "size": "48",
+        "weight": null,
+        "color": "#FFFFFF",
+        "lh": "46",
+        "ls": null
+      },
+      {
+        "at": "@资源位固有-3张券",
+        "text": "*规则详见优惠券列表",
+        "name": "*规则详见优惠券列表",
+        "font": "PingFang SC",
+        "size": "24",
+        "weight": null,
+        "color": "#FFFFFF",
+        "lh": "24",
+        "ls": null
+      },
+      {
+        "at": "@资源位固有-3张券",
+        "text": "7",
+        "name": "7",
+        "font": "Uni Sans",
+        "size": "100",
+        "weight": "900",
+        "color": "#FFFFFF",
+        "lh": "100",
+        "ls": null
+      },
+      {
+        "at": "@资源位固有-3张券",
+        "text": "起",
+        "name": "起",
+        "font": "PingFang SC",
+        "size": "21.84",
+        "weight": "500",
+        "color": "#FFFFFF",
+        "lh": "21.84",
+        "ls": null
+      },
+      {
+        "at": "@资源位固有-3张券",
+        "text": "折",
+        "name": "折",
+        "font": "MFYuanHei",
+        "size": "42",
+        "weight": null,
+        "color": "#FFFFFF",
+        "lh": "42",
+        "ls": null
+      },
+      {
+        "at": "@资源位固有-3张券",
+        "text": "快送优惠券",
+        "name": "快送优惠券",
+        "font": "MFYuanHei",
+        "size": "48",
+        "weight": null,
+        "color": "#FFFFFF",
+        "lh": "46",
+        "ls": null
+      },
+      {
+        "at": "@资源位固有-3张券",
+        "text": "*规则详见优惠券列表",
+        "name": "*规则详见优惠券列表",
+        "font": "PingFang SC",
+        "size": "24",
+        "weight": null,
+        "color": "#FFFFFF",
+        "lh": "24",
+        "ls": null
+      },
+      {
+        "at": "@资源位固有-3张券",
+        "text": "免单",
+        "name": "免单",
+        "font": "MF YuanHei",
+        "size": "75",
+        "weight": null,
+        "color": "#FFFFFF",
+        "lh": "100",
+        "ls": null
+      },
+      {
+        "at": "@资源位固有-3张券",
+        "text": "快送优惠券",
+        "name": "快送优惠券",
+        "font": "MFYuanHei",
+        "size": "48",
+        "weight": null,
+        "color": "#FFFFFF",
+        "lh": "46",
+        "ls": null
+      },
+      {
+        "at": "@资源位固有-3张券",
+        "text": "*规则详见优惠券列表",
+        "name": "*规则详见优惠券列表",
+        "font": "PingFang SC",
+        "size": "24",
+        "weight": null,
+        "color": "#FFFFFF",
+        "lh": "24",
+        "ls": null
+      },
+      {
+        "at": "@资源位固有-cta",
+        "text": "收下",
+        "name": "收下",
+        "font": "MFYuanHei",
+        "size": "72",
+        "weight": null,
+        "color": "#FFFFFF",
+        "lh": "72",
+        "ls": "7.2"
+      },
+      {
+        "at": null,
+        "text": "全城汽车送｜慢必赔",
+        "name": "全城汽车送｜慢必赔",
+        "font": "PingFang HK",
+        "size": "31.74",
+        "weight": null,
+        "color": "#FFFFFF",
+        "lh": "27.77",
+        "ls": "7.94"
+      }
+    ]
+  },
+  "08-主端首页-下拉banner.txt": {
+    "frame": "主端首页-下拉banner",
+    "texts": [
+      {
+        "at": "@资源位固有-只改文字的主标题",
+        "text": "送心意 就是快",
+        "name": "送心意 就是快",
+        "font": "PingFang SC",
+        "size": "28",
+        "weight": "500",
+        "color": "#1A1A1A",
+        "lh": "28",
+        "ls": null
+      },
+      {
+        "at": "@资源位固有-只改文字的副标题",
+        "text": "七夕发单5折起",
+        "name": "七夕发单5折起",
+        "font": "PingFang SC",
+        "size": "24",
+        "weight": null,
+        "color": "#999999",
+        "lh": "20.52",
+        "ls": null
+      },
+      {
+        "at": "@cta",
+        "text": "立即领取",
+        "name": "立即领取",
+        "font": "PingFang SC",
+        "size": "22",
+        "weight": "500",
+        "color": "#FFFFFF",
+        "lh": "22",
+        "ls": null
+      }
+    ]
+  },
+  "09-快送-送货-下拉banner.txt": {
+    "frame": "快送-送货-下拉banner",
+    "texts": [
+      {
+        "at": "@资源位固有-只改文字的主标题",
+        "text": "送心意 就是快",
+        "name": "送心意 就是快",
+        "font": "PingFang SC",
+        "size": "28",
+        "weight": "500",
+        "color": "#1A1A1A",
+        "lh": "28",
+        "ls": null
+      },
+      {
+        "at": "@资源位固有-只改文字的副标题",
+        "text": "七夕发单5折起",
+        "name": "七夕发单5折起",
+        "font": "PingFang SC",
+        "size": "24",
+        "weight": null,
+        "color": "#999999",
+        "lh": "20.52",
+        "ls": null
+      },
+      {
+        "at": "@cta",
+        "text": "立即领取",
+        "name": "立即领取",
+        "font": "PingFang SC",
+        "size": "22",
+        "weight": "500",
+        "color": "#FFFFFF",
+        "lh": "22",
+        "ls": null
+      }
+    ]
+  },
+  "10-主端首页-下拉banner.txt": {
+    "frame": "主端首页-下拉banner",
+    "texts": [
+      {
+        "at": "@资源位固有-只改文字的主标题",
+        "text": "送心意 就是快",
+        "name": "送心意 就是快",
+        "font": "PingFang SC",
+        "size": "42.16",
+        "weight": "500",
+        "color": "#1A1A1A",
+        "lh": "42.16",
+        "ls": null
+      },
+      {
+        "at": "@资源位固有-只改文字的副标题",
+        "text": "七夕发单5折起",
+        "name": "七夕发单5折起",
+        "font": "PingFang SC",
+        "size": "36.14",
+        "weight": null,
+        "color": "#999999",
+        "lh": "30.9",
+        "ls": null
+      },
+      {
+        "at": "@cta",
+        "text": "立即领取",
+        "name": "立即领取",
+        "font": "PingFang SC",
+        "size": "33.13",
+        "weight": "500",
+        "color": "#FFFFFF",
+        "lh": "33.13",
+        "ls": null
+      }
+    ]
+  },
+  "11-主端首页-超级banner.txt": {
+    "frame": "主端首页-超级banner",
+    "texts": []
+  },
+  "12-快送-送货-底部banner-1.txt": {
+    "frame": "快送-送货-底部banner-1",
+    "texts": []
+  },
+  "13-青桔cross banner.txt": {
+    "frame": "青桔cross banner",
+    "texts": []
+  },
+  "14-行中XP-超级banner.txt": {
+    "frame": "行中XP-超级banner",
+    "texts": []
+  },
+  "15-地址栏banner.txt": {
+    "frame": "地址栏banner",
+    "texts": [
+      {
+        "at": "@资源位固有-cta",
+        "text": "去下单",
+        "name": "去下单",
+        "font": "Alimama ShuHeiTi",
+        "size": "22",
+        "weight": "700",
+        "color": "#FFFFFF",
+        "lh": "22",
+        "ls": "0.88"
+      },
+      {
+        "at": "@资源位固有-只改文字的标题",
+        "text": "七夕送心意就是快 发单",
+        "name": null,
+        "font": "MFYuanHei",
+        "size": "28",
+        "weight": null,
+        "color": null,
+        "lh": "33.84",
+        "ls": "1.12"
+      },
+      {
+        "at": "@资源位固有-只改文字的标题",
+        "text": "5",
+        "name": null,
+        "font": "Uni Sans",
+        "size": "28",
+        "weight": "900",
+        "color": "#FF6435",
+        "lh": "33.84",
+        "ls": "1.12"
+      },
+      {
+        "at": "@资源位固有-只改文字的标题",
+        "text": "折起",
+        "name": null,
+        "font": "MFYuanHei",
+        "size": "28",
+        "weight": null,
+        "color": "#FF6435",
+        "lh": "33.84",
+        "ls": "1.12"
+      }
+    ]
+  },
+  "16-新版下拉区banner小卡.txt": {
+    "frame": "新版下拉区banner小卡",
+    "texts": [
+      {
+        "at": null,
+        "text": "送心意 就是快",
+        "name": "送心意 就是快",
+        "font": "PingFang SC",
+        "size": "28",
+        "weight": "500",
+        "color": "#1A1A1A",
+        "lh": "28",
+        "ls": null
+      },
+      {
+        "at": null,
+        "text": "七夕发单5折起",
+        "name": "七夕发单5折起",
+        "font": "PingFang SC",
+        "size": "24",
+        "weight": null,
+        "color": "#999999",
+        "lh": "24",
+        "ls": null
+      }
+    ]
+  },
+  "17-顺风车690_180.txt": {
+    "frame": "顺风车690*180",
+    "texts": []
+  },
+  "18-青桔- cross.txt": {
+    "frame": "青桔- cross",
+    "texts": [
+      {
+        "at": null,
+        "text": "*具体规则见详情页",
+        "name": "*具体规则见详情页",
+        "font": "Alibaba PuHuiTi 2.0",
+        "size": "11.56",
+        "weight": null,
+        "color": "#FF5296",
+        "lh": "16",
+        "ls": null
+      }
+    ]
+  },
+  "19-顺风车-XP.txt": {
+    "frame": "顺风车-XP",
+    "texts": [
+      {
+        "at": null,
+        "text": "点击查看",
+        "name": "点击查看",
+        "font": "HYQiHei",
+        "size": "24",
+        "weight": null,
+        "color": "#757575",
+        "lh": "32",
+        "ls": null
+      }
+    ]
+  },
+  "20-顺风车-首页主卡.txt": {
+    "frame": "顺风车-首页主卡",
+    "texts": [
+      {
+        "at": null,
+        "text": "鲜花快送5折起",
+        "name": "鲜花快送5折起",
+        "font": "Alimama FangYuanTi VF",
+        "size": "28",
+        "weight": "700",
+        "color": "#222222",
+        "lh": "32",
+        "ls": null
+      },
+      {
+        "at": null,
+        "text": "又快又稳 爱不等待",
+        "name": "又快又稳 爱不等待",
+        "font": "PingFang SC",
+        "size": "24",
+        "weight": null,
+        "color": "#000000",
+        "lh": "20",
+        "ls": null
+      },
+      {
+        "at": null,
+        "text": "立即查看",
+        "name": "立即查看",
+        "font": "PingFang SC",
+        "size": "24",
+        "weight": "500",
+        "color": "#FF6435",
+        "lh": "20",
+        "ls": null
+      }
+    ]
+  },
+  "21-网约车主卡a-1.txt": {
+    "frame": "网约车主卡a-1",
+    "texts": [
+      {
+        "at": null,
+        "text": "七夕送心意，汽车送低至",
+        "name": "七夕送心意，汽车送低至",
+        "font": "PingFang SC",
+        "size": "36",
+        "weight": "500",
+        "color": "#222222",
+        "lh": "36",
+        "ls": null
+      },
+      {
+        "at": null,
+        "text": "5",
+        "name": "5",
+        "font": "Barlow Semi Condensed",
+        "size": "54",
+        "weight": "500",
+        "color": "#FF6542",
+        "lh": "47",
+        "ls": null
+      },
+      {
+        "at": null,
+        "text": "折起！",
+        "name": "折起！",
+        "font": "PingFang SC",
+        "size": "36",
+        "weight": "500",
+        "color": "#222222",
+        "lh": "36",
+        "ls": null
+      },
+      {
+        "at": null,
+        "text": "收下",
+        "name": "收下",
+        "font": "PingFang SC",
+        "size": "36",
+        "weight": "600",
+        "color": "#FFFFFF",
+        "lh": "33",
+        "ls": null
+      }
+    ]
+  },
+  "22-顶部banner.txt": {
+    "frame": "顶部banner",
+    "texts": []
+  },
+  "23-超级banner——行中.txt": {
+    "frame": "超级banner——行中",
+    "texts": [
+      {
+        "at": "@tittle",
+        "text": "送心意 就是快",
+        "name": "送心意 就是快",
+        "font": "PingFang SC",
+        "size": "48.19",
+        "weight": null,
+        "color": "#FF6435",
+        "lh": "59.72",
+        "ls": "3.86"
+      },
+      {
+        "at": "@tittle",
+        "text": "汽车发单     折起",
+        "name": "用快送就是快！",
+        "font": "MF YuanHei",
+        "size": "84.72",
+        "weight": null,
+        "color": "#FF6435",
+        "lh": "102.72",
+        "ls": null
+      },
+      {
+        "at": "@tittle",
+        "text": "5",
+        "name": "用快送就是快！",
+        "font": "Uni Sans",
+        "size": "192.72",
+        "weight": "900",
+        "color": "#FF6435",
+        "lh": "138.75",
+        "ls": null
+      }
+    ]
+  }
+}

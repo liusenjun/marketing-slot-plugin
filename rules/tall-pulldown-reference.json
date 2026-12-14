@@ -1,0 +1,61 @@
+{
+  "documentId": "193185714992773",
+  "rootId": "228:07443",
+  "reviewedDate": "2026-11-22",
+  "selections": [
+    {
+      "nodeInfo": {
+        "documentId": 193185714992773,
+        "documentName": "营销延展规则资源包",
+        "documentPageId": "204:3066",
+        "documentPageName": "模板",
+        "isInstanceChild": false,
+        "nodeId": "233:05962",
+        "nodeName": "主端首页-下拉banner__521x626.4",
+        "nodeType": "frame",
+        "parentDirection": "row",
+        "parentId": "228:07443",
+        "rootId": "228:07443",
+        "targetNodeId": "233:05962"
+      },
+      "code": "<div\n  data-node-id=\"233:05962\"\n  data-name=\"主端首页-下拉banner__521x626.4\"\n  style=\"width: 521px; height: 624px; background: #DEF4F3; overflow: hidden; position: relative\">\n  <div\n    data-node-id=\"233:05977\"\n    data-name=\"@title\"\n    style=\"width: 268px; height: 43px; position: absolute; left: 36.46px; top: 49.58px; z-index: 0\">\n    <span\n      data-node-id=\"233:05978\"\n      data-name=\"送心意 就是快\"\n      style=\"color: #1A1A1A; font-size: 42.16px; font-family: PingFang SC; text-align: justify; font-weight: 500; line-height: 42.16px; position: absolute; left: calc(100% - 268px + 0px); top: calc(100% - 43px + 0px); z-index: 0\">\n      送心意 就是快\n    </span>\n  </div>\n  <div\n    data-node-id=\"233:05972\"\n    data-name=\"@subtitle\"\n    style=\"width: 239px; height: 31px; position: absolute; left: 36.46px; top: 116.2px; z-index: 1\">\n    <span\n      data-node-id=\"233:05973\"\n      data-name=\"七夕发单5折起\"\n      style=\"color: #999999; font-size: 36.14px; font-family: PingFang SC; text-align: justify; line-height: 30.9px; position: absolute; left: calc(100% - 239px + 0px); top: calc(100% - 31px + 0px); z-index: 0\">\n      七夕发单5折起\n    </span>\n  </div>\n  <div\n    data-node-id=\"233:05969\"\n    data-name=\"@hero\"\n    style=\"width: 308.01px; height: 364px; position: absolute; left: 185px; top: 153px; z-index: 2\">\n    <img\n      data-node-id=\"233:05970\"\n      data-name=\"餐饮-主体\"\n      style=\"position: absolute; left: 0px; top: 0px; z-index: 0; width: 289.48px; height: 344.67px; object-fit: cover\"\n      src=\"./asset/images/餐饮-主体-233-05970.png\"\n      title=\"餐饮-主体\" />\n    <img\n      data-node-id=\"233:05971\"\n      data-name=\"鲜花-车\"\n      style=\"position: absolute; transform: rotate(-0.44deg); transform-origin: 0 0; left: 56.74px; top: 207.96px; z-index: 1; width: 250.07px; height: 156.04px; object-fit: cover\"\n      src=\"./asset/images/鲜花-车-233-05971.png\"\n      title=\"鲜花-车\" />\n  </div>\n  <div\n    data-node-id=\"233:05964\"\n    data-name=\"@cta\"\n    style=\"width: 204.2px; height: 70.5px; background: #FF6435; border-radius: 243.94px; position: absolute; left: 7.78%; right: 53.02%; top: 82.93%; bottom: 5.77%; z-index: 3\">\n    <span\n      data-node-id=\"233:05965\"\n      data-name=\"立即领取\"\n      style=\"color: #FFFFFF; font-size: 33.13px; font-family: PingFang SC; text-align: justify; font-weight: 500; line-height: 33.13px; position: absolute; left: calc(100% - 204.2px + 35.09px); top: calc(100% - 70.5px + 19.44px); z-index: 0\">\n      立即领取\n    </span>\n  </div>\n</div>\n",
+      "svg": {}
+    },
+    {
+      "nodeInfo": {
+        "documentId": 193185714992773,
+        "documentName": "营销延展规则资源包",
+        "documentPageId": "204:3066",
+        "documentPageName": "模板",
+        "isInstanceChild": false,
+        "nodeId": "233:05922",
+        "nodeName": "主端首页-下拉banner__347x416",
+        "nodeType": "frame",
+        "parentDirection": "row",
+        "parentId": "228:07443",
+        "rootId": "228:07443",
+        "targetNodeId": "233:05922"
+      },
+      "code": "<div\n  data-node-id=\"233:05922\"\n  data-name=\"主端首页-下拉banner__347x416\"\n  style=\"width: 347px; height: 416px; background: #DEF4F3; overflow: hidden; position: relative\">\n  <div\n    data-node-id=\"233:05937\"\n    data-name=\"@title\"\n    style=\"width: 178px; height: 28px; position: absolute; left: 24.71px; top: 33.72px; z-index: 0\">\n    <span\n      data-node-id=\"233:05938\"\n      data-name=\"送心意 就是快\"\n      style=\"color: #1A1A1A; font-size: 28px; font-family: PingFang SC; text-align: justify; font-weight: 500; line-height: 28px; position: absolute; left: calc(100% - 178px + 0px); top: calc(100% - 28px + 0px); z-index: 0\">\n      送心意 就是快\n    </span>\n  </div>\n  <div\n    data-node-id=\"233:05929\"\n    data-name=\"@subtitle\"\n    style=\"width: 159px; height: 21px; position: absolute; left: 24.71px; top: 77.97px; z-index: 1\">\n    <span\n      data-node-id=\"233:05930\"\n      data-name=\"七夕发单5折起\"\n      style=\"color: #999999; font-size: 24px; font-family: PingFang SC; text-align: justify; line-height: 20.52px; position: absolute; left: calc(100% - 159px + 0px); top: calc(100% - 21px + 0px); z-index: 0\">\n      七夕发单5折起\n    </span>\n  </div>\n  <div\n    data-node-id=\"233:05934\"\n    data-name=\"@hero\"\n    style=\"width: 209px; height: 247px; position: absolute; left: 114px; top: 105px; z-index: 2\">\n    <img\n      data-node-id=\"233:05936\"\n      data-name=\"餐饮-主体\"\n      style=\"position: absolute; left: 0px; top: 0px; z-index: 0; width: 196.45px; height: 233.89px; object-fit: cover\"\n      src=\"./asset/images/餐饮-主体-233-05936.png\"\n      title=\"餐饮-主体\" />\n    <img\n      data-node-id=\"233:05935\"\n      data-name=\"鲜花-车\"\n      style=\"position: absolute; transform: rotate(-0.44deg); transform-origin: 0 0; left: 38.5px; top: 141.12px; z-index: 1; width: 169.69px; height: 105.88px; object-fit: cover\"\n      src=\"./asset/images/鲜花-车-233-05935.png\"\n      title=\"鲜花-车\" />\n  </div>\n  <div\n    data-node-id=\"233:05924\"\n    data-name=\"@cta\"\n    style=\"width: 136px; height: 47px; background: #FF6435; border-radius: 162px; position: absolute; left: 7.78%; right: 53.03%; top: 82.93%; bottom: 5.77%; z-index: 3\">\n    <span\n      data-node-id=\"233:05925\"\n      data-name=\"立即领取\"\n      style=\"color: #FFFFFF; font-size: 22px; font-family: PingFang SC; text-align: justify; font-weight: 500; line-height: 22px; position: absolute; left: calc(100% - 136px + 23.5px); top: calc(100% - 47px + 13px); z-index: 0\">\n      立即领取\n    </span>\n  </div>\n</div>\n",
+      "svg": {}
+    },
+    {
+      "nodeInfo": {
+        "documentId": 193185714992773,
+        "documentName": "营销延展规则资源包",
+        "documentPageId": "204:3066",
+        "documentPageName": "模板",
+        "isInstanceChild": false,
+        "nodeId": "233:05942",
+        "nodeName": "主端首页-下拉banner__347x416",
+        "nodeType": "frame",
+        "parentDirection": "row",
+        "parentId": "228:07443",
+        "rootId": "228:07443",
+        "targetNodeId": "233:05942"
+      },
+      "code": "<div\n  data-node-id=\"233:05942\"\n  data-name=\"主端首页-下拉banner__347x416\"\n  style=\"width: 346px; height: 416px; background: #DEF4F3; overflow: hidden; position: relative\">\n  <div\n    data-node-id=\"233:05957\"\n    data-name=\"@title\"\n    style=\"width: 178px; height: 28px; position: absolute; left: 24.21px; top: 33.72px; z-index: 0\">\n    <span\n      data-node-id=\"233:05958\"\n      data-name=\"送心意 就是快\"\n      style=\"color: #1A1A1A; font-size: 28px; font-family: PingFang SC; text-align: justify; font-weight: 500; line-height: 28px; position: absolute; left: calc(100% - 178px + 0px); top: calc(100% - 28px + 0px); z-index: 0\">\n      送心意 就是快\n    </span>\n  </div>\n  <div\n    data-node-id=\"233:05952\"\n    data-name=\"@subtitle\"\n    style=\"width: 159px; height: 21px; position: absolute; left: 24.21px; top: 77.97px; z-index: 1\">\n    <span\n      data-node-id=\"233:05953\"\n      data-name=\"七夕发单5折起\"\n      style=\"color: #999999; font-size: 24px; font-family: PingFang SC; text-align: justify; line-height: 20.52px; position: absolute; left: calc(100% - 159px + 0px); top: calc(100% - 21px + 0px); z-index: 0\">\n      七夕发单5折起\n    </span>\n  </div>\n  <div\n    data-node-id=\"233:05949\"\n    data-name=\"@hero\"\n    style=\"width: 209px; height: 247px; position: absolute; left: 114px; top: 105px; z-index: 2\">\n    <img\n      data-node-id=\"233:05951\"\n      data-name=\"餐饮-主体\"\n      style=\"position: absolute; left: 0px; top: 0px; z-index: 0; width: 196.45px; height: 233.89px; object-fit: cover\"\n      src=\"./asset/images/餐饮-主体-233-05951.png\"\n      title=\"餐饮-主体\" />\n    <img\n      data-node-id=\"233:05950\"\n      data-name=\"鲜花-车\"\n      style=\"position: absolute; transform: rotate(-0.44deg); transform-origin: 0 0; left: 38.5px; top: 141.12px; z-index: 1; width: 169.69px; height: 105.88px; object-fit: cover\"\n      src=\"./asset/images/鲜花-车-233-05950.png\"\n      title=\"鲜花-车\" />\n  </div>\n  <div\n    data-node-id=\"233:05944\"\n    data-name=\"@cta\"\n    style=\"width: 135.61px; height: 47px; background: #FF6435; border-radius: 162px; position: absolute; left: 7.78%; right: 53.03%; top: 82.93%; bottom: 5.77%; z-index: 3\">\n    <span\n      data-node-id=\"233:05945\"\n      data-name=\"立即领取\"\n      style=\"color: #FFFFFF; font-size: 22px; font-family: PingFang SC; text-align: justify; font-weight: 500; line-height: 22px; position: absolute; left: calc(100% - 135.61px + 23.3px); top: calc(100% - 47px + 13px); z-index: 0\">\n      立即领取\n    </span>\n  </div>\n</div>\n",
+      "svg": {}
+    }
+  ]
+}

@@ -1,0 +1,161 @@
+{
+  "rule": "规则3-实验",
+  "documentId": "193185714992773",
+  "capturedAt": "2026-10-28T03:03:15.635Z",
+  "bundleSha256": "01e68c54897404d6a2e75aae4dc348aa51b240ce6c902b1d40d19d75b6c44d57",
+  "note": "仅开发溯源；生产入口不导入此文件，生成无需原始设计文件。",
+  "bannerExtension": {
+    "date": "2026-10-28",
+    "version": "fixed-assets-r30",
+    "documentId": "193185714992773",
+    "nodeIds": [
+      "126:6015",
+      "126:6072",
+      "126:6129",
+      "126:6186",
+      "126:6243",
+      "126:6283",
+      "126:6342",
+      "126:6568"
+    ],
+    "capture": "tmp/banner-capture-r30.json",
+    "normalization": "地址栏固定文案前 11 字仅保留黑色填充，移除覆盖正文的橙色叠加填充；折扣和按钮保留橙色。",
+    "note": "八份新布局合并到既有九份布局；顶部使用源背景/装饰与规则布局，不内置参考图。"
+  },
+  "bannerRefinement": {
+    "date": "2026-10-28",
+    "version": "fixed-assets-r31",
+    "reference": "tmp/banner-reference-style-diff.json",
+    "changes": "主端圆角24、CTA(564,24)；快送CTA y17；青桔170 CTA x568；八张标题/按钮主题色统一FF6435，白色保留；地址栏正文亦按统一标题色改橙。",
+    "shadowStatus": "MCP将圆形CTA导出为SVG，内部最新投影参数未取得；保留已有投影，不宣称已对齐。"
+  },
+  "addressFixedCopyR32": {
+    "date": "2026-10-28",
+    "rule": "七夕送心意就是快 发单：黑色；5折起：FF6435；橙色按钮白字。独立固定文案规则，不经过艺术标题换色。",
+    "evidence": "tmp/r32-selected-issues.json",
+    "version": "fixed-assets-r32"
+  },
+  "bannerRenderingR33": {
+    "date": "2026-10-28",
+    "version": "fixed-assets-r33",
+    "header": "行中送心意就是快恢复源稿原生单行自动宽高；其他文字保持原策略。",
+    "shadows": {
+      "qingju-cross-710x140": {
+        "svgSha256": "28b4844a863b767db6e922d25de14baaa5d059eeb019a9eaaf0d30aaea989d80",
+        "source": "tmp/r33-svg_9f2bf6bc.svg",
+        "before": {
+          "offset": {
+            "x": 0,
+            "y": 4.007936477661133
+          },
+          "radius": 11.222222328186035,
+          "color": {
+            "r": 0.9176470637321472,
+            "g": 0.9764705896377563,
+            "b": 0.9960784316062927,
+            "a": 1
+          }
+        },
+        "template": {
+          "offset": {
+            "x": 0,
+            "y": 4.484126567840576
+          },
+          "radius": 12.555554389953613,
+          "color": {
+            "r": 1,
+            "g": 0.3960784375667572,
+            "b": 0.003921568859368563,
+            "a": 0.17462457716464996
+          }
+        },
+        "changed": true
+      },
+      "trip-super-1065x225": {
+        "svgSha256": "aa921b4eac46be92510d48a95492640df247b88e37941e1462e8bd797e7253c0",
+        "source": "tmp/r33-svg_16cb1db8.svg",
+        "before": {
+          "offset": {
+            "x": 0,
+            "y": 6.7063493728637695
+          },
+          "radius": 18.77777862548828,
+          "color": {
+            "r": 0.9176470637321472,
+            "g": 0.9764705896377563,
+            "b": 0.9960784316062927,
+            "a": 1
+          }
+        },
+        "template": {
+          "offset": {
+            "x": 0,
+            "y": 4.484126567840576
+          },
+          "radius": 12.555554389953613,
+          "color": {
+            "r": 1,
+            "g": 0.3960784375667572,
+            "b": 0.003921568859368563,
+            "a": 0.17462457716464996
+          }
+        },
+        "changed": true
+      },
+      "qingju-cross-710x170": {
+        "svgSha256": "8d4033d4bff971f75f149005d6001ad34b3a2cd87d7242fe8cc5275baca14fba",
+        "source": "tmp/r33-svg_b09a3f32.svg",
+        "before": {
+          "offset": {
+            "x": 0,
+            "y": 4.444444179534912
+          },
+          "radius": 12.444443702697754,
+          "color": {
+            "r": 1,
+            "g": 0.3960784375667572,
+            "b": 0.003921568859368563,
+            "a": 0.17462457716464996
+          }
+        },
+        "template": {
+          "offset": {
+            "x": 0,
+            "y": 4.444444179534912
+          },
+          "radius": 12.444443702697754,
+          "color": {
+            "r": 1,
+            "g": 0.3960784375667572,
+            "b": 0.003921568859368563,
+            "a": 0.17462457716464996
+          }
+        },
+        "changed": false
+      }
+    },
+    "evidence": [
+      "tmp/r33-selection.json",
+      "tmp/r33-compare-get_selection_node.json",
+      "tmp/r33-details.json",
+      "tmp/r33-textshots.json"
+    ]
+  },
+  "ctaShadowColorR34": {
+    "date": "2026-10-29",
+    "version": "fixed-assets-r34",
+    "layouts": [
+      "delivery-bottom-710x160",
+      "hitch-banner-690x180"
+    ],
+    "change": "仅将可见 CTA 外投影的旧粉色改为现有橙色 CTA 使用的 RGB (1, 0.3960784376, 0.0039215689)、alpha 0.1746245772；偏移、半径和隐藏内投影保持原值。",
+    "basis": "MasterGo MCP 已读取旧成图 150:45840、150:46547 的 CTA 150:45855、150:46553，截图显示粉色投影；对应模板 CTA 126:6121、126:6285 截图显示橙色投影。同尺寸主端首页横条内置值已使用该橙色。新版宿主成图尚未生成复核。"
+  },
+  "wechatCtaHighlightR35": {
+    "date": "2026-10-29",
+    "version": "fixed-assets-r35",
+    "sourceNodeId": "126:5260",
+    "sourceSvgSha256": "736e4aa197ab743b1447ddafb8e0e682cab0b0c72b96449aae5407ac616469b0",
+    "change": "微信分享 CTA 的矩形 2399 使用模板导出的精确 SVG 轮廓（含原渐变和模糊），以 185×28 视口在 177×20 本地容器内偏移 -4/-4；避免 MasterGo 重建 PEN 时按节点宽度重算曲线。"
+  }
+}

@@ -1,0 +1,103 @@
+{
+  "version": "1.2.0",
+  "exportDate": "2026-10-23",
+  "source": {
+    "documentId": "193185714992773",
+    "rootId": "94:932",
+    "rule": "规则3"
+  },
+  "bitmapAssets": [
+    {
+      "file": "logo-mark.png",
+      "scale": 3,
+      "group": "@logo/logo",
+      "description": "白色版滴滴Logo图形（338×64）",
+      "usedIn": [
+        "开屏",
+        "弹窗品牌"
+      ]
+    },
+    {
+      "file": "service-card.png",
+      "scale": 2,
+      "group": "编组 3",
+      "description": "5服务入口（送货/特价拼车/快送跑腿/公交地铁/搬家）",
+      "usedIn": [
+        "开屏",
+        "底部"
+      ]
+    },
+    {
+      "file": "hand.png",
+      "scale": 2,
+      "group": "0ce1a352",
+      "description": "小手图标",
+      "usedIn": [
+        "服务卡旁"
+      ]
+    }
+  ],
+  "vectorAssets": [
+    {
+      "dir": "assets/vectors/ling-kuaisong.svg",
+      "description": "「领」按钮·快送版（圆形#FF6435，126px）"
+    },
+    {
+      "dir": "assets/vectors/ling-qingju.svg",
+      "description": "「领」按钮·青桔版（圆形#FF5296，101px）"
+    },
+    {
+      "dir": "assets/vectors/ling-shunfeng.svg",
+      "description": "「领」按钮·顺风车版（圆形#FF5296，126px）"
+    },
+    {
+      "dir": "assets/vectors/home-bar.svg",
+      "description": "底部留白（白色矩形）"
+    }
+  ],
+  "parameterizedAssets": [
+    {
+      "spec": "coupon-spec.json",
+      "description": "券面：玻璃容器+3张券（面额/折起/文案全部可编辑）"
+    },
+    {
+      "spec": "ling-button-spec.json",
+      "description": "「领」按钮：圆形颜色/尺寸随资源位配置，白色领字固定"
+    },
+    {
+      "spec": "home-bar-spec.json",
+      "description": "底部留白：白色矩形参数化"
+    },
+    {
+      "spec": "cta-popup-spec.json",
+      "description": "弹窗CTA：收下（渐变胶囊+白边）"
+    },
+    {
+      "spec": "cta-address-spec.json",
+      "description": "地址栏CTA：去下单（实心橙胶囊+白边）"
+    }
+  ],
+  "note": "位图=不可编辑位图；参数化=生成真实可编辑节点；矢量=SVG按资源位配置。",
+  "packagedResourceBundle": {
+    "file": "assets/packaged/fixed-bundle.json",
+    "version": "fixed-assets-r22",
+    "runtimeTemplateRequired": false,
+    "editable": true,
+    "moduleKeys": [
+      "wechat-claim-order"
+    ],
+    "layoutKeys": [
+      "home-pulldown-347x416",
+      "delivery-pulldown-346x416",
+      "home-pulldown-521x626-4",
+      "pulldown-small-347x200",
+      "hitch-xp-710x150",
+      "hitch-home-350x415",
+      "ride-main-a1-1065x162",
+      "popup-three-coupons-884x1178",
+      "ride-post-trip-popup-884x1178"
+    ],
+    "provenance": "assets/packaged/provenance.json",
+    "note": "开发采集后随插件编译发布；生成只读输入主开屏。原始节点ID仅留开发溯源，不参与运行时解析。"
+  }
+}

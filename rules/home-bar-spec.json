@@ -1,0 +1,10 @@
+{
+  "name": "home-bar",
+  "description": "底部留白：白色矩形（1242×383 @y=2304）",
+  "type": "rectangle",
+  "width": 1242,
+  "height": 383,
+  "fill": "#FFFFFF",
+  "x": 0,
+  "y": 2304
+}

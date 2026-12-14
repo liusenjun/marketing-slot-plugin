@@ -1,0 +1,7 @@
+{
+  "name": "资源位延展 v2",
+  "api": "1.0.0",
+  "main": "./main.js",
+  "ui": "./ui.html",
+  "version": "1.0.0"
+}

@@ -1,0 +1,4 @@
+interface:
+  display_name: "开屏自动编组"
+  short_description: "结合图层与视觉识别主体、装饰和遮挡关系，整理 MasterGo 开屏输入"
+  default_prompt: "使用 $mastergo-splash-grouping，通过 MCP 检查选中的开屏，在副本中按资源位延展规范编组，安排前后层级并保留原画面，通过 MasterGo 裁切能力收紧素材多余空白，不做抠图。"

@@ -1,0 +1,41 @@
+{
+  "name": "resource-slot-extension-v2",
+  "version": "1.0.0",
+  "description": "MasterGo 资源位延展插件：选中开屏一键生成全部资源位",
+  "scripts": {
+    "build": "node esbuild.config.mjs production",
+    "watch": "node esbuild.config.mjs watch",
+    "typecheck": "tsc --noEmit",
+    "test:subject": "node tools/check-subject-recommendation.mjs && node tools/check-subject-ui.mjs",
+    "test:tall": "node tools/check-tall.mjs && node tools/check-subject-ui.mjs && node tools/check-tall-coupon-popups.mjs",
+    "test:generation": "node tools/check-generation.mjs",
+    "test:production-startup": "node tools/check-production-startup.mjs",
+    "test:hero-reference": "node tools/check-hero-reference.mjs",
+    "test:layout": "node tools/check-layout.mjs",
+    "test:slots": "node tools/check-slots.mjs",
+    "test:input": "node tools/check-input.mjs",
+    "test:paint-contract": "tsc --noEmit --strict --skipLibCheck --target ES2020 --module ESNext --moduleResolution bundler tools/check-paint-contract.ts tools/check-asset-contract.ts",
+    "test:native-cards": "node tools/check-native-cards.mjs",
+    "test:packaged-assets": "node tools/check-packaged-assets.mjs",
+    "test:capture": "node tools/check-capture.mjs",
+    "test:source-protection": "node tools/check-source-protection.mjs",
+    "test:sandbox-codec": "node tools/check-sandbox-codec.mjs",
+    "test:theme-color": "node tools/check-theme-color.mjs",
+    "test:theme-ui": "node tools/check-theme-ui.mjs",
+    "test:popup-theme": "node tools/check-popup-theme.mjs",
+    "test:banners": "node tools/check-banners.mjs",
+    "test:title-contrast": "node tools/check-title-contrast.mjs",
+    "test:batch-layout": "node tools/check-batch-layout.mjs",
+    "test:reliability": "node tools/check-reliability.mjs",
+    "test:source-batches": "node tools/check-source-batches.mjs"
+  },
+  "devDependencies": {
+    "@mastergo/plugin-typings": "2.19.4",
+    "@types/node": "^22.0.0",
+    "esbuild": "^0.24.0",
+    "typescript": "^5.6.0"
+  },
+  "dependencies": {
+    "fflate": "0.8.3"
+  }
+}

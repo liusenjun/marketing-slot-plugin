@@ -1,0 +1,49 @@
+{
+  "name": "ling-button",
+  "description": "「领」按钮：圆形+白色领字+阴影，圆形颜色/尺寸随资源位配置",
+  "variants": [
+    {
+      "slot": "主端首页-超级banner",
+      "renderSize": [
+        126,
+        126
+      ],
+      "circleColor": "#FF6435",
+      "circleR": 63.000003814697266,
+      "canvasPos": [
+        557,
+        27
+      ],
+      "lingColor": "#FFFFFF",
+      "shadow": "drop-shadow(0 5px 7px rgba(255,101,53,0.17))"
+    },
+    {
+      "slot": "青桔-cross",
+      "renderSize": [
+        101,
+        101
+      ],
+      "circleColor": "#FF5296",
+      "circleR": 50.5,
+      "canvasPos": null,
+      "lingColor": "#FFFFFF",
+      "shadow": "drop-shadow(0 5px 7px rgba(255,101,53,0.17))"
+    },
+    {
+      "slot": "顺风车690×180",
+      "renderSize": [
+        126,
+        126
+      ],
+      "circleColor": "#FF5296",
+      "circleR": 63.0,
+      "canvasPos": [
+        541,
+        27
+      ],
+      "lingColor": "#FFFFFF",
+      "shadow": "drop-shadow(0 5px 7px rgba(255,101,53,0.17))"
+    }
+  ],
+  "vectorAssets": "assets/vectors/ling-*.svg"
+}

@@ -1,0 +1,48 @@
+{
+  "version": "fixed-assets-tall-coupon-native-r93",
+  "sha256": "9c48058c81d9a8ffacc6e5d4d29f4dc27544383e22e643b349448374e406016d",
+  "layouts": [
+    "home-pulldown-347x416",
+    "delivery-pulldown-346x416",
+    "home-pulldown-521x626-4",
+    "pulldown-small-347x200",
+    "hitch-xp-710x150",
+    "hitch-home-350x415",
+    "ride-main-a1-1065x162",
+    "popup-three-coupons-884x1178",
+    "ride-post-trip-popup-884x1178",
+    "home-super-710x180",
+    "delivery-bottom-710x160",
+    "qingju-cross-710x170",
+    "trip-xp-710x150",
+    "address-710x110",
+    "hitch-banner-690x180",
+    "qingju-cross-710x140",
+    "trip-super-1065x225",
+    "delivery-coupon-popup-1",
+    "delivery-coupon-popup-2",
+    "delivery-coupon-popup-3"
+  ],
+  "modules": [
+    "wechat-claim-order"
+  ],
+  "embedded": true,
+  "templateRequired": false,
+  "oneTimeSourceRecovery": false,
+  "subjectProfiles": {
+    "wide": {
+      "available": true,
+      "slotCount": 22
+    },
+    "tall": {
+      "available": true,
+      "slotCount": 22,
+      "rulesSha256": "45f53316e2224e85f3679da12df7ffaa65915c3bea0526222b81c4340e51f2ed",
+      "titleTransformsSha256": "fc2b48a37519de5ff7e9b91fc384f9b5b2ffeb358cc71243d2eab636e51a2620",
+      "fixedModulesSha256": "f5bc29d5a49ad7e89192a90d9434973be782a24efb7f5358f6080dcec28b38d0"
+    },
+    "full": {
+      "available": false
+    }
+  }
+}

@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8" />
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: -apple-system, "PingFang SC", sans-serif;
+    font-size: 13px;
+    color: #1a1a1a;
+    background: #f7f7f8;
+    padding: 16px;
+  }
+  h1 { font-size: 15px; margin-bottom: 14px; }
+  .card {
+    background: #fff;
+    border-radius: 12px;
+    padding: 14px;
+    margin-bottom: 12px;
+  }
+  .row { display: flex; align-items: center; justify-content: space-between; margin-bottom: 6px; gap: 8px; flex-wrap: wrap; }
+  #selection-label, .issue { overflow-wrap: anywhere; }
+  .issue { margin-top: 12px; font-size: 12px; line-height: 1.6; }
+  .issue p { margin: 4px 0; }
+  .issue-path { font-size: 11px; color: #888; }
+  details { margin-top: 6px; }
+  summary { cursor: pointer; }
+  button.locate { margin: 5px 6px 0 0; padding: 5px 9px; max-width: 100%; overflow-wrap: anywhere; text-align: left; border: 1px solid #ddd; border-radius: 6px; background: white; cursor: pointer; }
+  #check-message, #connection-note { font-size: 12px; line-height: 1.6; margin-top: 8px; overflow-wrap: anywhere; }
+  .ok { color: #16a34a; }
+  .bad { color: #dc2626; }
+  .muted { color: #888; }
+  .groups { font-size: 12px; color: #555; line-height: 1.7; }
+  .alignment-row { display: flex; align-items: center; justify-content: space-between; gap: 8px; margin-top: 8px; font-size: 12px; }
+  .alignment-options { display: flex; align-items: center; gap: 12px; white-space: nowrap; }
+  .alignment-options label { display: inline-flex; align-items: center; gap: 3px; cursor: pointer; }
+  .alignment-options input { margin: 0; accent-color: #1677ff; }
+  .subject-types { min-width: 0; border: 0; }
+  .subject-types legend { padding: 0; font-size: 13px; font-weight: 600; }
+  .subject-intro { margin: 6px 0 12px; color: #777; font-size: 12px; line-height: 1.5; }
+  .subject-options { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px; }
+  .subject-choice { position: relative; min-width: 0; cursor: pointer; }
+  .subject-choice input { position: absolute; top: 11px; right: 10px; width: 14px; height: 14px; margin: 0; accent-color: #ff6435; z-index: 1; cursor: inherit; }
+  .subject-option-body { display: flex; align-items: center; flex-direction: column; min-width: 0; padding: 30px 5px 11px; border: 1px solid #e5e5e9; border-radius: 10px; background: #fff; transition: background .12s, border-color .12s; }
+  .subject-choice img { display: block; width: 59px; height: 98px; object-fit: contain; margin-bottom: 10px; }
+  .subject-name { font-size: 13px; line-height: 20px; font-weight: 600; }
+  .subject-choice input:not(:disabled):not(:checked):hover + .subject-option-body,
+  .subject-choice:hover input:not(:disabled):not(:checked) + .subject-option-body { border-color: #ffb29b; background: #fffaf7; }
+  .subject-choice input:checked + .subject-option-body { border-color: #ff6435; background: #fff5ef; box-shadow: inset 0 0 0 1px #ff6435; }
+  .subject-choice input:checked + .subject-option-body .subject-name { color: #cc471e; }
+  .subject-choice input:focus-visible + .subject-option-body { outline: 2px solid #1f2937; outline-offset: 3px; }
+  .subject-choice input:disabled { cursor: not-allowed; }
+  .subject-choice input:disabled + .subject-option-body { cursor: not-allowed; }
+  .subject-choice.is-unavailable .subject-option-body { background: #f8f8fa; color: #999; }
+  .subject-choice.is-unavailable img { opacity: .5; }
+  .subject-badge { position: absolute; top: 9px; left: 8px; font-size: 10px; line-height: 17px; color: #888; }
+  #subject-message { margin-top: 10px; font-size: 12px; line-height: 1.5; }
+  #subject-message:empty { display: none; }
+  @media (prefers-reduced-motion: reduce) { .subject-option-body { transition: none; } }
+  .slots { max-height: 260px; overflow-y: auto; }
+  .slot { display: flex; align-items: center; padding: 4px 0; }
+  .slot input { margin-right: 8px; }
+  .slot-group { margin: 2px 0; padding: 2px 0; }
+  .slot-group-title { display: block; margin-bottom: 5px; font-size: 12px; }
+  .category-tabs { display: flex; gap: 3px; padding: 3px; background: #f2f2f4; border-radius: 7px; margin: 8px 0; }
+  .category-tab { flex: 1; border: 0; padding: 5px 8px; border-radius: 5px; background: transparent; cursor: pointer; font-size: 12px; line-height: 16px; }
+  .category-tab[aria-selected="true"] { background: white; color: #d94d24; font-weight: 500; }
+  .slot-group-row { display: flex; align-items: center; gap: 8px; }
+  .slot-group-toggle { flex: 1; text-align: left; border: 0; background: transparent; padding: 5px 0; cursor: pointer; font-weight: 600; }
+  .slot-group-members { padding-left: 22px; }
+  .slot-subgroup + .slot-subgroup { margin-top: 8px; }
+  .slot-subgroup-title { display: flex; align-items: center; gap: 8px; padding: 5px 0; font-size: 12px; font-weight: 600; color: #555; cursor: pointer; }
+  .slot-subgroup-members { padding-left: 22px; }
+  #layout-hint, #layout-scope, #layout-note, #layout-message { font-size: 12px; line-height: 1.6; margin-top: 6px; }
+  .layout-actions { display: flex; gap: 8px; }
+  button:disabled { cursor: not-allowed; opacity: .6; }
+  #theme-color-choices { display: grid; grid-template-columns: repeat(7, minmax(0, 1fr)); gap: 7px; margin: 12px 0; }
+  .theme-color-option { min-width: 0; }
+  .theme-color-option .theme-color-choice { width: 100%; }
+  .theme-color-hex { display: block; width: 100%; margin-top: 6px; text-align: center; white-space: nowrap; font: 9px/13px ui-monospace, SFMono-Regular, Menlo, monospace; letter-spacing: -.45px; color: #666; }
+  .theme-color-choice { height: 34px; border: 1px solid rgba(0,0,0,.13); border-radius: 6px; cursor: pointer; position: relative; }
+  .theme-color-choice[aria-pressed="true"] { outline: 2px solid #ff6435; outline-offset: 2px; }
+  .theme-color-choice[aria-pressed="true"]::after { content: "✓"; position: absolute; inset: 0; display: grid; place-items: center; color: #333; font-size: 17px; }
+  .theme-color-choice:focus-visible { box-shadow: 0 0 0 4px #222; }
+  .theme-color-choice:disabled { cursor: wait; }
+  #theme-color-swatch { display: inline-block; width: 20px; height: 20px; border: 1px solid #ddd; border-radius: 4px; flex-shrink: 0; }
+  #theme-color-note, #theme-color-scope, #theme-color-message { font-size: 12px; line-height: 1.6; margin-top: 5px; }
+  #popup-theme-preview { height: 66px; border: 1px solid #eee; border-radius: 6px; margin: 10px 0; }
+  #popup-theme-scope, #popup-theme-note, #popup-theme-message { font-size: 12px; line-height: 1.6; margin: 6px 0; overflow-wrap: anywhere; }
+  #popup-theme-levels { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); width: 100%; margin: 8px 0; font-size: 12px; line-height: 1.6; color: #666; }
+  #popup-theme-levels span { min-width: 0; text-align: center; white-space: nowrap; }
+  #popup-theme-levels span + span { border-left: 1px solid #d9d9de; }
+  .popup-color-inputs { display: flex; align-items: center; gap: 8px; margin: 10px 0; }
+  #popup-theme-picker { width: 42px; height: 34px; padding: 2px; border: 1px solid #ddd; border-radius: 4px; }
+  #popup-theme-hex { min-width: 0; width: 110px; padding: 7px; border: 1px solid #ddd; border-radius: 4px; }
+  .progress-bar {
+    height: 8px; background: #eee; border-radius: 4px; overflow: hidden; margin: 10px 0;
+  }
+  .progress-fill { height: 100%; background: #ff6435; width: 0; transition: width .2s; }
+  .generation-status { display: flex; align-items: center; gap: 8px; height: 44px; }
+  #gen-label {
+    flex: 1; min-width: 0; height: 44px; line-height: 22px;
+    display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 2;
+    overflow: hidden; overflow-wrap: anywhere; text-overflow: ellipsis;
+  }
+  #gen-reassurance {
+    margin: 8px 0 0 24px; font-size: 12px; line-height: 20px;
+    color: #777; white-space: pre-line; overflow-wrap: anywhere;
+  }
+  #gen-reassurance:empty { display: none; }
+  .loading-spinner {
+    width: 14px; height: 14px; flex: none; border: 2px solid #ffd6c8;
+    border-top-color: #ff6435; border-radius: 50%; animation: spinner-turn .8s linear infinite;
+  }
+  @keyframes spinner-turn { to { transform: rotate(360deg); } }
+  @media (prefers-reduced-motion: reduce) { .loading-spinner { animation: none; } }
+  .log { font-size: 12px; line-height: 1.8; max-height: 260px; overflow-y: auto; }
+  .log .s { color: #16a34a; }
+  .log .d { color: #d97706; }
+  .log .f { color: #dc2626; }
+  button.primary {
+    width: 100%; padding: 11px; border: none; border-radius: 10px;
+    background: #ff6435; color: #fff; font-size: 14px; font-weight: 600; cursor: pointer;
+  }
+  button.primary:disabled { background: #ccc; cursor: not-allowed; }
+  button.ghost {
+    width: 100%; padding: 9px; margin-top: 8px; border: 1px solid #ddd; background: #fff;
+    border-radius: 10px; cursor: pointer; font-size: 13px;
+  }
+  #state-result { margin-bottom: 16px; }
+  #state-ready { margin-bottom: 16px; }
+  .hidden { display: none; }
+  .summary { font-size: 13px; margin-bottom: 8px; }
+</style>
+</head>
+<body>
+  <h1>资源位延展 v2</h1>
+  <div id="build-version" class="muted" style="font-size: 11px; margin: -8px 0 12px">构建版本：subject-geometry-r105</div>
+
+  <!-- Ready state -->
+  <div id="state-ready">
+    <div class="card">
+      <div class="row">
+        <span>输入源</span>
+        <span id="selection-label" class="muted">请选择源开屏</span>
+      </div>
+      <div id="groups" class="groups"></div>
+      <div class="alignment-row">
+        <span id="alignment-label">背景裁切对齐</span>
+        <div class="alignment-options" role="radiogroup" aria-labelledby="alignment-label">
+          <label><input id="background-alignment-top" type="radio" name="background-alignment" value="top" checked>顶部对齐</label>
+          <label><input id="background-alignment-center" type="radio" name="background-alignment" value="center">居中对齐</label>
+        </div>
+      </div>
+    </div>
+    <div class="card">
+      <div class="row">
+        <span>生成范围</span>
+        <span class="muted"><a href="#" id="select-all">全选</a> · <a href="#" id="select-none">清空</a></span>
+      </div>
+      <div class="category-tabs" role="tablist" aria-label="资源位分类方式">
+        <button id="tab-style" class="category-tab" role="tab" aria-selected="true" aria-controls="slots">按样式</button>
+        <button id="tab-business" class="category-tab" role="tab" aria-selected="false" aria-controls="slots" tabindex="-1">按业务</button>
+      </div>
+      <div id="slots" class="slots" role="tabpanel" aria-labelledby="tab-style"></div>
+      <p id="layout-hint" class="muted"></p>
+    </div>
+    <div id="input-check" class="card hidden">
+      <div id="check-status" role="status" aria-live="polite"></div>
+      <div id="check-issues"></div>
+      <div id="check-message" class="muted" role="status" aria-live="polite"></div>
+      <button class="ghost" id="btn-recheck">再次检查</button>
+    </div>
+    <div id="connection-note" class="muted hidden" role="status"></div>
+    <button class="primary" id="btn-generate" disabled>开始生成</button>
+    <button class="ghost" id="btn-reselect">重新检测选中</button>
+  </div>
+
+  <!-- Composition confirmation: no output is generated before confirmation. -->
+  <div id="state-subject" class="hidden">
+    <div class="card">
+      <fieldset id="subject-type" class="subject-types" aria-describedby="subject-intro subject-message">
+        <legend id="subject-legend" tabindex="-1">主体类型</legend>
+        <p id="subject-intro" class="subject-intro" role="status" aria-live="polite"></p>
+        <div class="subject-options">
+          <label class="subject-choice">
+            <input id="subject-type-wide" type="radio" name="subject-type" value="wide" disabled>
+            <span class="subject-option-body">
+              <img src="__SUBJECT_IMAGE_WIDE__" alt="" width="196" height="326">
+              <span class="subject-name">横展型</span>
+
+            </span>
+          </label>
+          <label class="subject-choice">
+            <input id="subject-type-tall" type="radio" name="subject-type" value="tall" disabled>
+            <span class="subject-option-body">
+              <img src="__SUBJECT_IMAGE_TALL__" alt="" width="196" height="326">
+              <span class="subject-name">纵长型</span>
+
+            </span>
+          </label>
+          <label class="subject-choice is-unavailable">
+            <input id="subject-type-full" type="radio" name="subject-type" value="full" disabled>
+            <span class="subject-option-body">
+              <span class="subject-badge">待开放</span>
+              <img src="__SUBJECT_IMAGE_FULL__" alt="" width="196" height="326">
+              <span class="subject-name">饱满型</span>
+
+            </span>
+          </label>
+        </div>
+
+        <p id="subject-message" class="muted" role="status" aria-live="polite"></p>
+      </fieldset>
+    </div>
+    <button class="primary" id="btn-confirm-subject" disabled>确认并生成</button>
+    <button class="ghost" id="btn-back-subject">返回上一步</button>
+  </div>
+
+  <!-- Generating state -->
+  <div id="state-generating" class="hidden">
+    <div class="card">
+      <div class="generation-status" role="status" aria-live="polite">
+        <span class="loading-spinner" aria-hidden="true"></span>
+        <span id="gen-label">正在生成</span>
+      </div>
+      <div id="gen-reassurance" role="status" aria-live="polite"></div>
+      <div class="progress-bar"><div class="progress-fill" id="gen-fill"></div></div>
+      <div id="gen-log" class="log"></div>
+    </div>
+  </div>
+
+
+  <!-- Result state -->
+  <div id="state-result" class="hidden">
+    <div class="card">
+      <div class="summary" id="result-summary"></div>
+      <details id="result-details">
+        <summary id="result-details-label">完成内容</summary>
+        <div id="result-log" class="log"></div>
+      </details>
+    </div>
+    <button class="primary" id="btn-again">再次生成</button>
+  </div>
+
+  <div id="layout-panel" class="card hidden">
+    <strong>结果重排</strong>
+    <p id="layout-scope"></p>
+    <p id="layout-note" class="muted">选中一张生成结果，即可重排整批。</p>
+    <div class="layout-actions">
+      <button id="btn-layout-style" class="ghost" disabled>按样式重排</button>
+      <button id="btn-layout-business" class="ghost" disabled>按业务重排</button>
+    </div>
+    <p id="layout-message" role="status" aria-live="polite"></p>
+  </div>
+
+  <div id="popup-theme-panel" class="card hidden">
+    <strong>主题渐变色</strong>
+    <p id="popup-theme-scope" class="muted"></p>
+    <p id="popup-theme-note" class="muted"></p>
+    <div id="popup-theme-preview" role="img" aria-label="主题渐变预览：浓主题色至柔和色，再至纯白"></div>
+    <div id="popup-theme-levels">
+      <span id="popup-theme-deep-level"></span>
+      <span id="popup-theme-secondary-level"></span>
+      <span>底部白色</span>
+    </div>
+    <div class="popup-color-inputs">
+      <label for="popup-theme-picker">10%主色</label>
+      <input type="color" id="popup-theme-picker" aria-label="选择主题渐变色" value="#A0A0A0" />
+      <input type="text" id="popup-theme-hex" aria-label="主题主色十六进制值" maxlength="7" value="#A0A0A0" spellcheck="false" />
+    </div>
+    <button id="btn-apply-popup-theme" class="primary" disabled>应用主题色</button>
+    <p id="popup-theme-message" role="status" aria-live="polite"></p>
+  </div>
+
+  <div id="theme-color-panel" class="card hidden">
+    <strong>营销主题底色</strong>
+    <div class="row" style="margin-top:8px;justify-content:flex-start">
+      <span id="theme-color-swatch" aria-hidden="true"></span><span id="theme-color-current"></span>
+    </div>
+    <p id="theme-color-scope" class="muted"></p>
+    <p id="theme-color-note" class="muted"></p>
+    <div id="theme-color-choices" role="group" aria-label="选择营销主题底色"></div>
+    <button id="btn-apply-theme-color" class="primary" disabled>统一应用底色</button>
+    <p id="theme-color-message" role="status" aria-live="polite"></p>
+  </div>
+
+  <script>
+  /*__UI_JS__*/
+  </script>
+</body>
+</html>

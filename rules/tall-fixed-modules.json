@@ -1,0 +1,1390 @@
+{
+  "home-pulldown-347x416": [
+    {
+      "targetName": "@title",
+      "asset": {
+        "type": "FRAME",
+        "name": "@title",
+        "width": 178.0,
+        "height": 28.0,
+        "transform": [
+          [
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            1,
+            0
+          ]
+        ],
+        "props": {
+          "fills": [],
+          "clipsContent": false
+        },
+        "children": [
+          {
+            "type": "TEXT",
+            "name": "送心意 就是快",
+            "width": 196.0,
+            "height": 28.0,
+            "transform": [
+              [
+                1,
+                0,
+                0.0
+              ],
+              [
+                0,
+                1,
+                0.0
+              ]
+            ],
+            "props": {
+              "fills": [],
+              "clipsContent": false,
+              "characters": "送心意 就是快",
+              "textAlignHorizontal": "LEFT"
+            },
+            "textSizing": "native-single-line",
+            "textStyles": [
+              {
+                "start": 0,
+                "end": 7,
+                "textStyle": {
+                  "fontName": {
+                    "family": "PingFang SC",
+                    "style": "Medium"
+                  },
+                  "fontSize": 28.0,
+                  "lineHeight": {
+                    "unit": "PIXELS",
+                    "value": 28.0
+                  },
+                  "letterSpacing": {
+                    "unit": "PIXELS",
+                    "value": 0
+                  },
+                  "fontWeight": 500.0
+                },
+                "fills": [
+                  {
+                    "type": "SOLID",
+                    "color": {
+                      "r": 0.10196078431372549,
+                      "g": 0.10196078431372549,
+                      "b": 0.10196078431372549,
+                      "a": 1
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "targetName": "@subtitle",
+      "asset": {
+        "type": "FRAME",
+        "name": "@subtitle",
+        "width": 159.0,
+        "height": 21.0,
+        "transform": [
+          [
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            1,
+            0
+          ]
+        ],
+        "props": {
+          "fills": [],
+          "clipsContent": false
+        },
+        "children": [
+          {
+            "type": "TEXT",
+            "name": "七夕发单5折起",
+            "width": 168.0,
+            "height": 20.52,
+            "transform": [
+              [
+                1,
+                0,
+                0.0
+              ],
+              [
+                0,
+                1,
+                0.0
+              ]
+            ],
+            "props": {
+              "fills": [],
+              "clipsContent": false,
+              "characters": "七夕发单5折起",
+              "textAlignHorizontal": "LEFT"
+            },
+            "textSizing": "native-single-line",
+            "textStyles": [
+              {
+                "start": 0,
+                "end": 7,
+                "textStyle": {
+                  "fontName": {
+                    "family": "PingFang SC",
+                    "style": "Regular"
+                  },
+                  "fontSize": 24.0,
+                  "lineHeight": {
+                    "unit": "PIXELS",
+                    "value": 20.52
+                  },
+                  "letterSpacing": {
+                    "unit": "PIXELS",
+                    "value": 0
+                  },
+                  "fontWeight": 400
+                },
+                "fills": [
+                  {
+                    "type": "SOLID",
+                    "color": {
+                      "r": 0.6,
+                      "g": 0.6,
+                      "b": 0.6,
+                      "a": 1
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "targetName": "@cta",
+      "asset": {
+        "type": "FRAME",
+        "name": "@cta",
+        "width": 136.0,
+        "height": 47.0,
+        "transform": [
+          [
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            1,
+            0
+          ]
+        ],
+        "props": {
+          "fills": [
+            {
+              "type": "SOLID",
+              "color": {
+                "r": 1.0,
+                "g": 0.39215686274509803,
+                "b": 0.20784313725490197,
+                "a": 1
+              }
+            }
+          ],
+          "clipsContent": false,
+          "cornerRadius": 162.0
+        },
+        "children": [
+          {
+            "type": "TEXT",
+            "name": "立即领取",
+            "width": 88.0,
+            "height": 22.0,
+            "transform": [
+              [
+                1,
+                0,
+                23.5
+              ],
+              [
+                0,
+                1,
+                13.0
+              ]
+            ],
+            "props": {
+              "fills": [],
+              "clipsContent": false,
+              "characters": "立即领取",
+              "textAlignHorizontal": "LEFT"
+            },
+            "textSizing": "native-single-line",
+            "textStyles": [
+              {
+                "start": 0,
+                "end": 4,
+                "textStyle": {
+                  "fontName": {
+                    "family": "PingFang SC",
+                    "style": "Medium"
+                  },
+                  "fontSize": 22.0,
+                  "lineHeight": {
+                    "unit": "PIXELS",
+                    "value": 22.0
+                  },
+                  "letterSpacing": {
+                    "unit": "PIXELS",
+                    "value": 0
+                  },
+                  "fontWeight": 500.0
+                },
+                "fills": [
+                  {
+                    "type": "SOLID",
+                    "color": {
+                      "r": 1.0,
+                      "g": 1.0,
+                      "b": 1.0,
+                      "a": 1
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "home-pulldown-521x626-4": [
+    {
+      "targetName": "@title",
+      "asset": {
+        "type": "FRAME",
+        "name": "@title",
+        "width": 268.0,
+        "height": 43.0,
+        "transform": [
+          [
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            1,
+            0
+          ]
+        ],
+        "props": {
+          "fills": [],
+          "clipsContent": false
+        },
+        "children": [
+          {
+            "type": "TEXT",
+            "name": "送心意 就是快",
+            "width": 295.12,
+            "height": 42.16,
+            "transform": [
+              [
+                1,
+                0,
+                0.0
+              ],
+              [
+                0,
+                1,
+                0.0
+              ]
+            ],
+            "props": {
+              "fills": [],
+              "clipsContent": false,
+              "characters": "送心意 就是快",
+              "textAlignHorizontal": "LEFT"
+            },
+            "textSizing": "native-single-line",
+            "textStyles": [
+              {
+                "start": 0,
+                "end": 7,
+                "textStyle": {
+                  "fontName": {
+                    "family": "PingFang SC",
+                    "style": "Medium"
+                  },
+                  "fontSize": 42.16,
+                  "lineHeight": {
+                    "unit": "PIXELS",
+                    "value": 42.16
+                  },
+                  "letterSpacing": {
+                    "unit": "PIXELS",
+                    "value": 0
+                  },
+                  "fontWeight": 500.0
+                },
+                "fills": [
+                  {
+                    "type": "SOLID",
+                    "color": {
+                      "r": 0.10196078431372549,
+                      "g": 0.10196078431372549,
+                      "b": 0.10196078431372549,
+                      "a": 1
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "targetName": "@subtitle",
+      "asset": {
+        "type": "FRAME",
+        "name": "@subtitle",
+        "width": 239.0,
+        "height": 31.0,
+        "transform": [
+          [
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            1,
+            0
+          ]
+        ],
+        "props": {
+          "fills": [],
+          "clipsContent": false
+        },
+        "children": [
+          {
+            "type": "TEXT",
+            "name": "七夕发单5折起",
+            "width": 252.98000000000002,
+            "height": 30.9,
+            "transform": [
+              [
+                1,
+                0,
+                0.0
+              ],
+              [
+                0,
+                1,
+                0.0
+              ]
+            ],
+            "props": {
+              "fills": [],
+              "clipsContent": false,
+              "characters": "七夕发单5折起",
+              "textAlignHorizontal": "LEFT"
+            },
+            "textSizing": "native-single-line",
+            "textStyles": [
+              {
+                "start": 0,
+                "end": 7,
+                "textStyle": {
+                  "fontName": {
+                    "family": "PingFang SC",
+                    "style": "Regular"
+                  },
+                  "fontSize": 36.14,
+                  "lineHeight": {
+                    "unit": "PIXELS",
+                    "value": 30.9
+                  },
+                  "letterSpacing": {
+                    "unit": "PIXELS",
+                    "value": 0
+                  },
+                  "fontWeight": 400
+                },
+                "fills": [
+                  {
+                    "type": "SOLID",
+                    "color": {
+                      "r": 0.6,
+                      "g": 0.6,
+                      "b": 0.6,
+                      "a": 1
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "targetName": "@cta",
+      "asset": {
+        "type": "FRAME",
+        "name": "@cta",
+        "width": 204.2,
+        "height": 70.5,
+        "transform": [
+          [
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            1,
+            0
+          ]
+        ],
+        "props": {
+          "fills": [
+            {
+              "type": "SOLID",
+              "color": {
+                "r": 1.0,
+                "g": 0.39215686274509803,
+                "b": 0.20784313725490197,
+                "a": 1
+              }
+            }
+          ],
+          "clipsContent": false,
+          "cornerRadius": 243.94
+        },
+        "children": [
+          {
+            "type": "TEXT",
+            "name": "立即领取",
+            "width": 132.52,
+            "height": 33.13,
+            "transform": [
+              [
+                1,
+                0,
+                35.09
+              ],
+              [
+                0,
+                1,
+                19.44
+              ]
+            ],
+            "props": {
+              "fills": [],
+              "clipsContent": false,
+              "characters": "立即领取",
+              "textAlignHorizontal": "LEFT"
+            },
+            "textSizing": "native-single-line",
+            "textStyles": [
+              {
+                "start": 0,
+                "end": 4,
+                "textStyle": {
+                  "fontName": {
+                    "family": "PingFang SC",
+                    "style": "Medium"
+                  },
+                  "fontSize": 33.13,
+                  "lineHeight": {
+                    "unit": "PIXELS",
+                    "value": 33.13
+                  },
+                  "letterSpacing": {
+                    "unit": "PIXELS",
+                    "value": 0
+                  },
+                  "fontWeight": 500.0
+                },
+                "fills": [
+                  {
+                    "type": "SOLID",
+                    "color": {
+                      "r": 1.0,
+                      "g": 1.0,
+                      "b": 1.0,
+                      "a": 1
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "delivery-pulldown-346x416": [
+    {
+      "targetName": "@title",
+      "asset": {
+        "type": "FRAME",
+        "name": "@title",
+        "width": 178.0,
+        "height": 28.0,
+        "transform": [
+          [
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            1,
+            0
+          ]
+        ],
+        "props": {
+          "fills": [],
+          "clipsContent": false
+        },
+        "children": [
+          {
+            "type": "TEXT",
+            "name": "送心意 就是快",
+            "width": 196.0,
+            "height": 28.0,
+            "transform": [
+              [
+                1,
+                0,
+                0.0
+              ],
+              [
+                0,
+                1,
+                0.0
+              ]
+            ],
+            "props": {
+              "fills": [],
+              "clipsContent": false,
+              "characters": "送心意 就是快",
+              "textAlignHorizontal": "LEFT"
+            },
+            "textSizing": "native-single-line",
+            "textStyles": [
+              {
+                "start": 0,
+                "end": 7,
+                "textStyle": {
+                  "fontName": {
+                    "family": "PingFang SC",
+                    "style": "Medium"
+                  },
+                  "fontSize": 28.0,
+                  "lineHeight": {
+                    "unit": "PIXELS",
+                    "value": 28.0
+                  },
+                  "letterSpacing": {
+                    "unit": "PIXELS",
+                    "value": 0
+                  },
+                  "fontWeight": 500.0
+                },
+                "fills": [
+                  {
+                    "type": "SOLID",
+                    "color": {
+                      "r": 0.10196078431372549,
+                      "g": 0.10196078431372549,
+                      "b": 0.10196078431372549,
+                      "a": 1
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "targetName": "@subtitle",
+      "asset": {
+        "type": "FRAME",
+        "name": "@subtitle",
+        "width": 159.0,
+        "height": 21.0,
+        "transform": [
+          [
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            1,
+            0
+          ]
+        ],
+        "props": {
+          "fills": [],
+          "clipsContent": false
+        },
+        "children": [
+          {
+            "type": "TEXT",
+            "name": "七夕发单5折起",
+            "width": 168.0,
+            "height": 20.52,
+            "transform": [
+              [
+                1,
+                0,
+                0.0
+              ],
+              [
+                0,
+                1,
+                0.0
+              ]
+            ],
+            "props": {
+              "fills": [],
+              "clipsContent": false,
+              "characters": "七夕发单5折起",
+              "textAlignHorizontal": "LEFT"
+            },
+            "textSizing": "native-single-line",
+            "textStyles": [
+              {
+                "start": 0,
+                "end": 7,
+                "textStyle": {
+                  "fontName": {
+                    "family": "PingFang SC",
+                    "style": "Regular"
+                  },
+                  "fontSize": 24.0,
+                  "lineHeight": {
+                    "unit": "PIXELS",
+                    "value": 20.52
+                  },
+                  "letterSpacing": {
+                    "unit": "PIXELS",
+                    "value": 0
+                  },
+                  "fontWeight": 400
+                },
+                "fills": [
+                  {
+                    "type": "SOLID",
+                    "color": {
+                      "r": 0.6,
+                      "g": 0.6,
+                      "b": 0.6,
+                      "a": 1
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "targetName": "@cta",
+      "asset": {
+        "type": "FRAME",
+        "name": "@cta",
+        "width": 135.61,
+        "height": 47.0,
+        "transform": [
+          [
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            1,
+            0
+          ]
+        ],
+        "props": {
+          "fills": [
+            {
+              "type": "SOLID",
+              "color": {
+                "r": 1.0,
+                "g": 0.39215686274509803,
+                "b": 0.20784313725490197,
+                "a": 1
+              }
+            }
+          ],
+          "clipsContent": false,
+          "cornerRadius": 162.0
+        },
+        "children": [
+          {
+            "type": "TEXT",
+            "name": "立即领取",
+            "width": 88.0,
+            "height": 22.0,
+            "transform": [
+              [
+                1,
+                0,
+                23.3
+              ],
+              [
+                0,
+                1,
+                13.0
+              ]
+            ],
+            "props": {
+              "fills": [],
+              "clipsContent": false,
+              "characters": "立即领取",
+              "textAlignHorizontal": "LEFT"
+            },
+            "textSizing": "native-single-line",
+            "textStyles": [
+              {
+                "start": 0,
+                "end": 4,
+                "textStyle": {
+                  "fontName": {
+                    "family": "PingFang SC",
+                    "style": "Medium"
+                  },
+                  "fontSize": 22.0,
+                  "lineHeight": {
+                    "unit": "PIXELS",
+                    "value": 22.0
+                  },
+                  "letterSpacing": {
+                    "unit": "PIXELS",
+                    "value": 0
+                  },
+                  "fontWeight": 500.0
+                },
+                "fills": [
+                  {
+                    "type": "SOLID",
+                    "color": {
+                      "r": 1.0,
+                      "g": 1.0,
+                      "b": 1.0,
+                      "a": 1
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "hitch-xp-710x150": [
+    {
+      "targetName": "七夕送心意就是快 发单5折起",
+      "asset": {
+        "type": "TEXT",
+        "name": "七夕送心意就是快 发单5折起",
+        "width": 416.0,
+        "height": 32.0,
+        "transform": [
+          [
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            1,
+            0
+          ]
+        ],
+        "props": {
+          "fills": [],
+          "clipsContent": false,
+          "characters": "行李快送5折起 出游空手玩",
+          "textAlignHorizontal": "LEFT"
+        },
+        "textSizing": "native-single-line",
+        "textStyles": [
+          {
+            "start": 0,
+            "end": 13,
+            "textStyle": {
+              "fontName": {
+                "family": "HYQiHei",
+                "style": "70S"
+              },
+              "fontSize": 32.0,
+              "lineHeight": {
+                "unit": "PIXELS",
+                "value": 32.0
+              },
+              "letterSpacing": {
+                "unit": "PIXELS",
+                "value": 0
+              },
+              "fontWeight": 400
+            },
+            "fills": [
+              {
+                "type": "SOLID",
+                "color": {
+                  "r": 0.0,
+                  "g": 0.0,
+                  "b": 0.0,
+                  "a": 1
+                }
+              }
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "hitch-home-350x415": [
+    {
+      "targetName": "@copy",
+      "asset": {
+        "type": "FRAME",
+        "name": "@copy",
+        "width": 373.0,
+        "height": 64.0,
+        "transform": [
+          [
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            1,
+            0
+          ]
+        ],
+        "props": {
+          "fills": [],
+          "clipsContent": false
+        },
+        "children": [
+          {
+            "type": "FRAME",
+            "name": "文案组合",
+            "width": 373.0,
+            "height": 64.0,
+            "transform": [
+              [
+                1,
+                0,
+                0.0
+              ],
+              [
+                0,
+                1,
+                0.0
+              ]
+            ],
+            "props": {
+              "fills": [],
+              "clipsContent": false
+            },
+            "children": [
+              {
+                "type": "TEXT",
+                "name": "@title",
+                "width": 196.0,
+                "height": 32.0,
+                "transform": [
+                  [
+                    1,
+                    0,
+                    0.0
+                  ],
+                  [
+                    0,
+                    1,
+                    0.0
+                  ]
+                ],
+                "props": {
+                  "fills": [],
+                  "clipsContent": false,
+                  "characters": "行李快送5折起",
+                  "textAlignHorizontal": "LEFT"
+                },
+                "textSizing": "native-single-line",
+                "textStyles": [
+                  {
+                    "start": 0,
+                    "end": 7,
+                    "textStyle": {
+                      "fontName": {
+                        "family": "Alimama FangYuanTi VF",
+                        "style": "Bold-Square"
+                      },
+                      "fontSize": 28.0,
+                      "lineHeight": {
+                        "unit": "PIXELS",
+                        "value": 32.0
+                      },
+                      "letterSpacing": {
+                        "unit": "PIXELS",
+                        "value": 0
+                      },
+                      "fontWeight": 700.0
+                    },
+                    "fills": [
+                      {
+                        "type": "SOLID",
+                        "color": {
+                          "r": 0.13333333333333333,
+                          "g": 0.13333333333333333,
+                          "b": 0.13333333333333333,
+                          "a": 1
+                        }
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "type": "TEXT",
+                "name": "@subtitle",
+                "width": 216.0,
+                "height": 20.0,
+                "transform": [
+                  [
+                    1,
+                    0,
+                    0.0
+                  ],
+                  [
+                    0,
+                    1,
+                    48.0
+                  ]
+                ],
+                "props": {
+                  "fills": [],
+                  "clipsContent": false,
+                  "characters": "人先玩，空手逛整天",
+                  "textAlignHorizontal": "LEFT"
+                },
+                "textSizing": "native-single-line",
+                "textStyles": [
+                  {
+                    "start": 0,
+                    "end": 9,
+                    "textStyle": {
+                      "fontName": {
+                        "family": "PingFang SC",
+                        "style": "Regular"
+                      },
+                      "fontSize": 24.0,
+                      "lineHeight": {
+                        "unit": "PIXELS",
+                        "value": 20.0
+                      },
+                      "letterSpacing": {
+                        "unit": "PIXELS",
+                        "value": 0
+                      },
+                      "fontWeight": 400
+                    },
+                    "fills": [
+                      {
+                        "type": "SOLID",
+                        "color": {
+                          "r": 0.0,
+                          "g": 0.0,
+                          "b": 0.0,
+                          "a": 1
+                        }
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "address-710x110": [
+    {
+      "targetName": "@title",
+      "asset": {
+        "type": "FRAME",
+        "name": "@title",
+        "width": 413.57,
+        "height": 33.81,
+        "transform": [
+          [
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            1,
+            0
+          ]
+        ],
+        "props": {
+          "fills": [],
+          "clipsContent": false
+        },
+        "children": [
+          {
+            "type": "TEXT",
+            "name": "行李快送 出游空手玩 低至5折起",
+            "width": 448.0,
+            "height": 33.84,
+            "transform": [
+              [
+                1,
+                0,
+                3.57
+              ],
+              [
+                0,
+                1,
+                0.0
+              ]
+            ],
+            "props": {
+              "fills": [],
+              "clipsContent": false,
+              "characters": "行李快送 出游空手玩 低至5折起",
+              "textAlignHorizontal": "LEFT"
+            },
+            "textSizing": "native-single-line",
+            "textStyles": [
+              {
+                "start": 0,
+                "end": 13,
+                "textStyle": {
+                  "fontName": {
+                    "family": "MFYuanHei",
+                    "style": "常规体"
+                  },
+                  "fontSize": 28.0,
+                  "lineHeight": {
+                    "unit": "PIXELS",
+                    "value": 33.84
+                  },
+                  "letterSpacing": {
+                    "unit": "PIXELS",
+                    "value": 1.12
+                  },
+                  "fontWeight": 400
+                },
+                "fills": [
+                  {
+                    "type": "SOLID",
+                    "color": {
+                      "r": 0.09411764705882353,
+                      "g": 0.09411764705882353,
+                      "b": 0.09411764705882353,
+                      "a": 1
+                    }
+                  }
+                ]
+              },
+              {
+                "start": 13,
+                "end": 14,
+                "textStyle": {
+                  "fontName": {
+                    "family": "Uni Sans",
+                    "style": "Heavy Caps"
+                  },
+                  "fontSize": 28.0,
+                  "lineHeight": {
+                    "unit": "PIXELS",
+                    "value": 33.84
+                  },
+                  "letterSpacing": {
+                    "unit": "PIXELS",
+                    "value": 1.12
+                  },
+                  "fontWeight": 900.0
+                },
+                "fills": [
+                  {
+                    "type": "SOLID",
+                    "color": {
+                      "r": 1.0,
+                      "g": 0.396078431372549,
+                      "b": 0.25882352941176473,
+                      "a": 1
+                    }
+                  }
+                ]
+              },
+              {
+                "start": 14,
+                "end": 16,
+                "textStyle": {
+                  "fontName": {
+                    "family": "MFYuanHei",
+                    "style": "常规体"
+                  },
+                  "fontSize": 28.0,
+                  "lineHeight": {
+                    "unit": "PIXELS",
+                    "value": 33.84
+                  },
+                  "letterSpacing": {
+                    "unit": "PIXELS",
+                    "value": 1.12
+                  },
+                  "fontWeight": 400
+                },
+                "fills": [
+                  {
+                    "type": "SOLID",
+                    "color": {
+                      "r": 1.0,
+                      "g": 0.396078431372549,
+                      "b": 0.25882352941176473,
+                      "a": 1
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "trip-super-1065x225": [
+    {
+      "targetName": "@title",
+      "asset": {
+        "type": "FRAME",
+        "name": "@title",
+        "width": 681.73,
+        "height": 179.29,
+        "transform": [
+          [
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            1,
+            0
+          ]
+        ],
+        "props": {
+          "fills": [],
+          "clipsContent": true
+        },
+        "children": [
+          {
+            "type": "TEXT",
+            "name": "行李先送走 空手逛整天",
+            "width": 382.47,
+            "height": 43.09,
+            "transform": [
+              [
+                1,
+                0,
+                46.03
+              ],
+              [
+                0,
+                1,
+                41.16
+              ]
+            ],
+            "props": {
+              "fills": [],
+              "clipsContent": false,
+              "characters": "行李先送走 空手逛整天",
+              "textAlignHorizontal": "LEFT"
+            },
+            "textSizing": "native-single-line",
+            "textStyles": [
+              {
+                "start": 0,
+                "end": 11,
+                "textStyle": {
+                  "fontName": {
+                    "family": "PingFang SC",
+                    "style": "Regular"
+                  },
+                  "fontSize": 34.77,
+                  "lineHeight": {
+                    "unit": "PIXELS",
+                    "value": 43.09
+                  },
+                  "letterSpacing": {
+                    "unit": "PIXELS",
+                    "value": -0.35
+                  },
+                  "fontWeight": 400
+                },
+                "fills": [
+                  {
+                    "type": "SOLID",
+                    "color": {
+                      "r": 1.0,
+                      "g": 0.39215686274509803,
+                      "b": 0.20784313725490197,
+                      "a": 1
+                    }
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "type": "TEXT",
+            "name": "用快送就是快！",
+            "width": 1050.0,
+            "height": 92.87,
+            "transform": [
+              [
+                1,
+                0,
+                39.62
+              ],
+              [
+                0,
+                1,
+                80.47
+              ]
+            ],
+            "props": {
+              "fills": [],
+              "clipsContent": false,
+              "characters": "汽车送行李       折起",
+              "textAlignHorizontal": "LEFT"
+            },
+            "textSizing": "native-single-line",
+            "textStyles": [
+              {
+                "start": 0,
+                "end": 14,
+                "textStyle": {
+                  "fontName": {
+                    "family": "MF YuanHei",
+                    "style": "Regular"
+                  },
+                  "fontSize": 75.0,
+                  "lineHeight": {
+                    "unit": "PIXELS",
+                    "value": 92.87
+                  },
+                  "letterSpacing": {
+                    "unit": "PIXELS",
+                    "value": -3.75
+                  },
+                  "fontWeight": 400
+                },
+                "fills": [
+                  {
+                    "type": "SOLID",
+                    "color": {
+                      "r": 1.0,
+                      "g": 0.39215686274509803,
+                      "b": 0.20784313725490197,
+                      "a": 1
+                    }
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "type": "TEXT",
+            "name": "用快送就是快！",
+            "width": 174.24,
+            "height": 125.44,
+            "transform": [
+              [
+                1,
+                0,
+                410.44
+              ],
+              [
+                0,
+                1,
+                43.9
+              ]
+            ],
+            "props": {
+              "fills": [],
+              "clipsContent": false,
+              "characters": "5",
+              "textAlignHorizontal": "LEFT"
+            },
+            "textSizing": "native-single-line",
+            "textStyles": [
+              {
+                "start": 0,
+                "end": 1,
+                "textStyle": {
+                  "fontName": {
+                    "family": "Uni Sans",
+                    "style": "Heavy Caps"
+                  },
+                  "fontSize": 174.24,
+                  "lineHeight": {
+                    "unit": "PIXELS",
+                    "value": 125.44
+                  },
+                  "letterSpacing": {
+                    "unit": "PIXELS",
+                    "value": -6.97
+                  },
+                  "fontWeight": 900.0
+                },
+                "fills": [
+                  {
+                    "type": "SOLID",
+                    "color": {
+                      "r": 1.0,
+                      "g": 0.39215686274509803,
+                      "b": 0.20784313725490197,
+                      "a": 1
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    }
+  ]
+}
