@@ -160,6 +160,10 @@ https://github.com/user-attachments/assets/d9ce6b90-10ff-4d7e-9cbf-733ca597a92d
 | `@slot-bottom-ui` | 底部服务区（服务卡、手势） | 锚定安全留白上方，服务卡保尺寸、按底距定位 |
 | `@slot-bottom-safe-area` | 底部安全留白 | 原样保留，顶部随目标高度上移 |
 
+每个分组放什么、命名时要注意什么，可以对照下图：
+
+![开屏图层命名规范](docs/images/layer-naming-guide.png)
+
 完整的源稿规范见[《2688 开屏输入规范》](docs/2688开屏输入规范.md)。
 
 ### 4. 固定模块随插件打包
