@@ -14,8 +14,7 @@
 
 ### 视频演示
 
-<!-- 演示视频：GitHub 会把 raw 链接的 mp4 当作视频渲染；若未显示，请点击下方链接观看 -->
-<img src="https://raw.githubusercontent.com/liusenjun/marketing-slot-plugin/main/docs/demo.mp4" alt="30 秒演示：从一张开屏生成整套资源位" width="100%">
+https://github.com/user-attachments/assets/d9ce6b90-10ff-4d7e-9cbf-733ca597a92d
 
 <p align="center"><a href="docs/demo.mp4">▶ 30 秒演示视频（无法播放时点此下载）</a></p>
 
